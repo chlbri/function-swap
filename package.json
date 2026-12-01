@@ -55,7 +55,7 @@
     "@types/node": "^26.1.1",
     "@vitest/coverage-v8": "^4.1.10",
     "@vitest/ui": "4.1.10",
-    "glob": "^13.0.6",
+    "glob": "^14.0.6",
     "globals": "^17.7.0",
     "husky": "^9.1.7",
     "onchange": "^7.1.0",
